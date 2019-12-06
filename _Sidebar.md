@@ -1,6 +1,8 @@
 # 快速导航
 [全部属性](https://github.com/angcyo/DslTabLayout/wiki/%E5%B1%9E%E6%80%A7%E5%A4%A7%E5%85%A8)
 
+[Item点击事件](https://github.com/angcyo/DslTabLayout/wiki/Item%E9%80%89%E4%B8%AD%E4%BA%8B%E4%BB%B6)
+
 # 联系作者
 
 [CSDN博客](https://blog.csdn.net/angcyo)
