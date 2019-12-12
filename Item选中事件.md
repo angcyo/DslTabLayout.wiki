@@ -65,4 +65,70 @@ open class DslSelectorConfig {
 
 比如, 颜色配置, 滑动配置等.
 
+
+```kotlin
+/**是否开启文本颜色*/
+var tabEnableTextColor = true
+    set(value) {
+        field = value
+        if (field) {
+            tabEnableIcoColor = true
+        }
+    }
+/**是否开启颜色渐变效果*/
+var tabEnableGradientColor = false
+    set(value) {
+        field = value
+        if (field) {
+            tabEnableIcoGradientColor = true
+        }
+    }
+/**选中的文本颜色*/
+var tabSelectColor: Int = Color.WHITE //Color.parseColor("#333333")
+/**未选中的文本颜色*/
+var tabDeselectColor: Int = Color.parseColor("#999999")
+/**是否开启Bold, 文本加粗*/
+var tabEnableTextBold = false
+/**是否开启图标颜色*/
+var tabEnableIcoColor = true
+/**是否开启图标颜色渐变效果*/
+var tabEnableIcoGradientColor = false
+/**选中的图标颜色*/
+var tabIcoSelectColor: Int = NO_COLOR
+    get() {
+        return if (field == NO_COLOR) tabSelectColor else field
+    }
+/**未选中的图标颜色*/
+var tabIcoDeselectColor: Int = NO_COLOR
+    get() {
+        return if (field == NO_COLOR) tabDeselectColor else field
+    }
+/**是否开启scale渐变效果*/
+var tabEnableGradientScale = false
+/**最小缩放的比例*/
+var tabMinScale = 0.8f
+/**大嘴缩放的比例*/
+var tabMaxScale = 1.2f
+var tabGradientCallback = TabGradientCallback()
+```
+
 具体可以参考源码.
+
+## 大致使用代码
+
+```kotlin
+val dslTabLayout = viewHolder.v<DslTabLayout>(R.id.tab_layout)
+dslTabLayout.configTabLayoutConfig {
+    //选中view的回调
+    onSelectViewChange = { fromView, selectViewList, reselect ->
+        val toView = selectViewList.first()
+        if (reselect) {
+            //重复选择
+        }
+    }
+    //选中index的回调
+    onSelectIndexChange = { fromIndex, selectIndexList, reselect ->
+        val toIndex = selectIndexList.first()
+    }
+}
+```
