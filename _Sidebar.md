@@ -3,6 +3,8 @@
 
 [Item点击事件](https://github.com/angcyo/DslTabLayout/wiki/Item%E9%80%89%E4%B8%AD%E4%BA%8B%E4%BB%B6)
 
+[角标](https://github.com/angcyo/DslTabLayout/wiki/%E8%A7%92%E6%A0%87)
+
 # 联系作者
 
 [CSDN博客](https://blog.csdn.net/angcyo)
