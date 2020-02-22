@@ -1,3 +1,21 @@
+`1.4.2`之后, 可以使用:
+
+```
+implementation 'com.github.angcyo.DslTablayout:ViewPager1Delegate:1.4.2'
+implementation 'com.github.angcyo.DslTablayout:ViewPager2Delegate:1.4.2'
+```
+
+```
+ViewPager1Delegate.install(viewPager, dslTabLayout)
+ViewPager2Delegate.install(viewPager2, dslTabLayout)
+```
+
+进行关联操作.
+
+---
+
+旧文如下:
+
 为了兼容`"androidx.viewpager:viewpager"` 和 `"androidx.viewpager2:viewpager2"`
 
 而又不想在库中强引入这2个库.
