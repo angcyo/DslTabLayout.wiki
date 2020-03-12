@@ -118,7 +118,7 @@ var tabGradientCallback = TabGradientCallback()
 
 ```kotlin
 val dslTabLayout = viewHolder.v<DslTabLayout>(R.id.tab_layout)
-dslTabLayout.configTabLayoutConfig {
+dslTabLayout?.configTabLayoutConfig {
     //选中view的回调
     onSelectViewChange = { fromView, selectViewList, reselect ->
         val toView = selectViewList.first()
