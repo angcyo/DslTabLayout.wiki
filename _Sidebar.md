@@ -5,6 +5,8 @@
 
 [角标](https://github.com/angcyo/DslTabLayout/wiki/%E8%A7%92%E6%A0%87)
 
+[指示器配置](https://github.com/angcyo/DslTabLayout/wiki/%E6%8C%87%E7%A4%BA%E5%99%A8%E9%85%8D%E7%BD%AE)
+
 [兼容ViewPager2](https://github.com/angcyo/DslTabLayout/wiki/ViewPager1%E5%92%8CViewPager2)
 
 # 联系作者
