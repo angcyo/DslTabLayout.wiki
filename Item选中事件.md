@@ -116,6 +116,9 @@ var tabGradientCallback = TabGradientCallback()
 
 ## 大致使用代码
 
+
+**kotlin使用如下:**
+
 ```kotlin
 val dslTabLayout = viewHolder.v<DslTabLayout>(R.id.tab_layout)
 dslTabLayout?.configTabLayoutConfig {
@@ -131,4 +134,39 @@ dslTabLayout?.configTabLayoutConfig {
         val toIndex = selectIndexList.first()
     }
 }
+```
+
+**java 使用如下:**
+
+```java
+tabLayout.configTabLayoutConfig(new Function1<DslTabLayoutConfig, Unit>() {
+    @Override
+    public Unit invoke(DslTabLayoutConfig dslTabLayoutConfig) {
+        dslTabLayoutConfig.setOnSelectItemView(new Function4<View, Integer, Boolean, Boolean, Boolean>() {
+            @Override
+            public Boolean invoke(View itemView, Integer index, Boolean select, Boolean fromUser) {
+                //当需要选中itemView时, 触发的回调.
+                //返回true, 拦截库中的默认处理.
+                return false;
+            }
+        });
+        dslTabLayoutConfig.setOnSelectViewChange(new Function4<View, List<? extends View>, Boolean, Boolean, Unit>() {
+            @Override
+            public Unit invoke(View fromView, List<? extends View> selectViewList, Boolean select, Boolean fromUser) {
+                //fromView 表示之前选中的view, 多选模式不支持.
+                //selectViewList 表示目前选中view的集合, 单选模式列表里面只有一个,可以使用selectViewList.get(0)获取.
+                return null;
+            }
+        });
+        dslTabLayoutConfig.setOnSelectIndexChange(new Function4<Integer, List<Integer>, Boolean, Boolean, Unit>() {
+            @Override
+            public Unit invoke(Integer fromIndex, List<Integer> selectIndexList, Boolean select, Boolean fromUser) {
+                //参考setOnSelectViewChange
+                //只不过对象从view,变成了view在ViewGroup中的索引
+                return null;
+            }
+        });
+        return null;
+    }
+});
 ```
