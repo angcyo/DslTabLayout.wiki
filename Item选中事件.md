@@ -108,7 +108,7 @@ var tabIcoDeselectColor: Int = NO_COLOR
 var tabEnableGradientScale = false
 /**最小缩放的比例*/
 var tabMinScale = 0.8f
-/**大嘴缩放的比例*/
+/**最大缩放的比例*/
 var tabMaxScale = 1.2f
 var tabGradientCallback = TabGradientCallback()
 ```
