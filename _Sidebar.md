@@ -9,6 +9,8 @@
 
 [兼容ViewPager2](https://github.com/angcyo/DslTabLayout/wiki/ViewPager1%E5%92%8CViewPager2)
 
+[用代码控制样式](https://github.com/angcyo/DslTabLayout/wiki/%E7%94%A8%E4%BB%A3%E7%A0%81%E6%8E%A7%E5%88%B6%E6%A0%B7%E5%BC%8F)
+
 # 联系作者
 
 [CSDN博客](https://blog.csdn.net/angcyo)
