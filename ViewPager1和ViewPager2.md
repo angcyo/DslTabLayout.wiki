@@ -107,3 +107,19 @@ class ViewPager2Delegate(val viewPager: ViewPager2, val dslTabLayout: DslTabLayo
 ```
 
 > 本来想把这2个类打成`library`, 考虑到依赖库的版本冲突的原因, 先搁置以下.
+
+**注意**
+
+如果覆盖了`onSelectIndexChange`操作, 那么`ViewPager`和`ViewPager2`的操作需要手动触发. 
+
+触发代码`dslTablayout._viewPagerDelegate?.onSetCurrentItem(fromIndex, toIndex)`
+
+```
+//如果设置[tabLayoutConfig?.onSelectIndexChange], 那么会覆盖[_viewPagerDelegate]的操作.
+tabLayoutConfig?.onSelectIndexChange?.invoke(
+    fromIndex,
+    selectList,
+    reselect,
+    fromUser
+) ?: _viewPagerDelegate?.onSetCurrentItem(fromIndex, toIndex)
+```
