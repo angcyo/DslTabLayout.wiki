@@ -135,6 +135,13 @@ dslTabLayout?.configTabLayoutConfig {
         val toIndex = selectIndexList.first()
     }
 }
+
+//3.2.4后也可以使用新的api
+
+dslTabLayout?.observeIndexChange { fromIndex, toIndex, reselect, fromUser ->
+    
+}
+
 ```
 
 **java 使用如下:**
