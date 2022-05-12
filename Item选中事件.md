@@ -146,6 +146,12 @@ dslTabLayout?.observeIndexChange { fromIndex, toIndex, reselect, fromUser ->
 
 **java 使用如下:**
 
+如果不是`kotlin`工程, 则需要引入`kotlin-stdlib`库:
+
+```
+implementation "org.jetbrains.kotlin:kotlin-stdlib-jdk8:$kotlin_version"
+```
+
 ```java
 tabLayout.configTabLayoutConfig(new Function1<DslTabLayoutConfig, Unit>() {
     @Override
